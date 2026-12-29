@@ -24,6 +24,7 @@ require("./server/modules/wiki");
 require("./server/modules/autolinks");
 require("./server/modules/store");
 require("./server/modules/newsletter");
+require("./server/modules/banner");
 require("./server/routes");
 
 var port = 2369;
